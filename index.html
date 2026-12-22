@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Quite HRS</title>
+  <style>
+    :root {
+      --bg: #fefae0;
+      --card: #ffffff;
+      --sage: #ccd5ae;
+      --sage-soft: #e9edc9;
+      --ink: #3b2a1a;
+      --muted: #6e5c4a;
+      --accent: #8a6a44;
+      --border: #e5dec9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--sage-soft);
+      color: #3b4a1f;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li + li {
+      margin-top: 6px;
+    }
+    .highlight {
+      background: #faf6e8;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+    code {
+      background: #f4efe0;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Offline &bull; Zero Data Collection</span>
+    <h1>Privacy Policy for Quite HRS</h1>
+    <p class="subtitle">
+      Package ID: <code>com.harshstag.quiethours</code> &bull; Developer: HarshStag &bull; Last Updated: December 23, 2026
+    </p>
+
+    <div class="highlight">
+      <strong>Summary:</strong> Quite HRS operates completely offline. The app does not request the Android <code>INTERNET</code> permission, does not include analytics or advertising SDKs, and does not collect, transmit, sell, or share any personal or device data to any server or third party.
+    </div>
+
+    <h2>1. Information Accessed &amp; Stored Locally On-Device</h2>
+    <p>
+      To automate your phone's audio profiles and quiet-hours rules, Quite HRS processes and stores the following information <strong>strictly locally on your device</strong> inside an app-private SQLite database (with Android cloud auto-backup disabled via <code>allowBackup="false"</code>):
+    </p>
+    <ul>
+      <li><strong>User Profile (Optional):</strong> Your display name, optional age, and optional gender entered during onboarding are stored locally only to personalize greetings inside the app.</li>
+      <li><strong>Audio &amp; Routine Rules:</strong> Your Stay Focus settings, AutoMate IF &rarr; THEN routines, Smart Unmute timers, and saved audio state snapshots.</li>
+      <li><strong>Do Not Disturb &amp; System Settings:</strong> Access to Notification Policy (<code>ACCESS_NOTIFICATION_POLICY</code>) and optional brightness settings (<code>WRITE_SETTINGS</code>) is used solely to apply and restore ringer modes, DND filters, and screen brightness when your rules trigger.</li>
+      <li><strong>Calendar Events (Optional):</strong> If you grant <code>READ_CALENDAR</code>, Quiet HRS reads local calendar event times and titles strictly on-device to match your Meeting Sync keywords and AutoMate calendar triggers.</li>
+      <li><strong>Contacts (Optional):</strong> If you grant <code>READ_CONTACTS</code>, Quiet HRS checks your local starred/VIP contacts and caller display names strictly on-device for Favorite Callers break-glass and Missed Calls cards.</li>
+      <li><strong>Call State &amp; Call Screening (Optional):</strong> If you enable <code>READ_PHONE_STATE</code> or the Call Screening role, Quiet HRS detects incoming and repeat callers locally to enable VIP break-glass, Whisper-to-Ring, and Missed Calls cards without requesting <code>READ_CALL_LOG</code> or <code>CALL_PHONE</code>.</li>
+      <li><strong>Notifications (Optional):</strong> If you grant Notification Access, Quiet HRS temporarily holds notifications from user-selected distractive apps locally while Stay Focus is active and checks optional meeting-app alerts strictly on-device.</li>
+      <li><strong>Wi-Fi &amp; Bluetooth Context (Optional):</strong> If you grant <code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_WIFI_STATE</code> or <code>BLUETOOTH_CONNECT</code>, Quiet HRS reads only your currently connected Wi-Fi SSID or paired Bluetooth device locally to trigger your chosen Wi-Fi/Bluetooth rules. Quiet HRS never tracks GPS coordinates or requests background location.</li>
+    </ul>
+
+    <h2>2. Data Collection, Sharing &amp; Third Parties</h2>
+    <ul>
+      <li><strong>Data Collected Off-Device:</strong> None. Zero bytes leave your device from Quite HRS.</li>
+      <li><strong>Data Shared With Third Parties:</strong> None. Quiet HRS does not share personal or device data with advertisers, data brokers, analytics providers, or cloud servers.</li>
+      <li><strong>User-Initiated External Actions:</strong> Tapping call-back, WhatsApp reply, or developer profile links explicitly opens your device's Dialer, WhatsApp, or browser using standard Android intents under your direct control.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>
+      All data remains solely on your phone under your control. You can clear held alerts, missed-call history, routines, or profile fields inside the app, delete all local data anytime via <strong>Android Settings &rarr; Apps &rarr; Quite HRS &rarr; Storage &rarr; Clear storage</strong>, or uninstall the app to remove its private database completely.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Quite HRS is a general utility intended for users aged 13 and above and does not knowingly collect personal information from anyone, including children under 13.
+    </p>
+
+    <h2>5. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or Quite HRS, please contact the developer:
+      <br />
+      <strong>HarshStag</strong> &mdash; Email: <em>hrsharshsingh@gmail.com</em>
+    </p>
+
+    <footer>
+      Quite HRS (<code>com.harshstag.quiethours</code>) &bull; Developed by HarshStag (@harshstag)
+    </footer>
+  </main>
+</body>
+</html>
